@@ -1,0 +1,5 @@
+region_name,unique_customers,total_orders,total_revenue,revenue_share_pct
+North,200,1243,1003923.3,26.9
+West,200,1241,922599.1,24.7
+South,199,1238,906774.6,24.3
+East,200,1242,904681.0,24.2
